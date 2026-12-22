@@ -19,11 +19,11 @@ Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
 <!-- fluxo -->
 ## Fluxo da aplicação
 
-Em **Gerenciar anúncios**, informe o produto, a URL HTTPS da imagem e o preço. O anúncio publicado aparece com as opções de pausar e excluir.
+Em **Gerenciar anúncios**, informe o produto, a URL HTTPS da imagem e o preço. Publique o anúncio e volte a **Ver ofertas**. A pesquisa por Câm encontra a câmera ativa.
 
-_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+_Interface executada localmente com React Native Web. A captura não inclui recursos nativos, como notificações e alertas do sistema._
 
-| Busca de ofertas | Anúncio de câmera no gerenciamento |
-| --- | --- |
-| <img src="docs/fluxo/1.png" width="310" alt="Busca de ofertas"> | <img src="docs/fluxo/2.png" width="310" alt="Anúncio de câmera no gerenciamento"> |
+| Busca de ofertas | Anúncio publicado | Resultado da busca |
+| --- | --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Busca de ofertas"> | <img src="docs/fluxo/2.png" width="310" alt="Anúncio publicado"> | <img src="docs/fluxo/3.png" width="310" alt="Resultado da busca"> |
 <!-- /fluxo -->
