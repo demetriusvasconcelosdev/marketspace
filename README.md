@@ -15,3 +15,15 @@ The native screen in src/ui consumes listings rules from src/domain. The state h
 ## Verification
 
 Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Em **Gerenciar anúncios**, informe o produto, a URL HTTPS da imagem e o preço. O anúncio publicado aparece com as opções de pausar e excluir.
+
+_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+
+| Busca de ofertas | Anúncio de câmera no gerenciamento |
+| --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Busca de ofertas"> | <img src="docs/fluxo/2.png" width="310" alt="Anúncio de câmera no gerenciamento"> |
+<!-- /fluxo -->
